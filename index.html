@@ -36,26 +36,27 @@
   <img src="./img/maze.jpg" class="card-img-top" alt="...">
   <div class="card-body">
     <h5 class="card-title" id="questiontext"></h5>
+
     
-<div class="card quiz-answer-card mb-2" onclick="answer(answer_1)">
+<div class="card quiz-answer-card mb-2" onclick="answer('answer_1')">
   <div class="card-body" id="answer_1">
     
   </div>
 </div>
 
-<div class="card quiz-answer-card mb-2" onclick="answer(answer_2)">
+<div class="card quiz-answer-card mb-2" onclick="answer('answer_2')">
   <div class="card-body" id="answer_2">
     
   </div>
 </div>
 
-<div class="card quiz-answer-card mb-2" onclick="answer(answer_3)">
+<div class="card quiz-answer-card mb-2" onclick="answer('answer_3')">
   <div class="card-body" id="answer_3">
     
   </div>
 </div>
 
-<div class="card quiz-answer-card mb-2" onclick="answer(answer_4)">
+<div class="card quiz-answer-card mb-2" onclick="answer('answer_4')">
   <div class="card-body" id="answer_4">
     
   </div>
@@ -66,7 +67,7 @@
 
   <span><b>1</b> von <b id="all-questions"></b> Fragen</span>
 
-<button type="button" class="btn btn-primary">Nächste Frage</button>
+<button onclick="nextQuestion()" id="next-button" class="btn btn-primary" disabled>Nächste Frage</button>
 
 </div>
 

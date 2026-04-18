@@ -31,3 +31,8 @@ body {
     padding-top: 12px;
 
 }
+
+.bg-success,
+.bg-danger {
+    color: white !important;
+}
