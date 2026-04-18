@@ -34,7 +34,13 @@
 <div class="container">
 <div class="card quiz-card";">
   <img src="./img/maze.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
+
+
+  <div class="card-body" id="endScreen" style="display: none;"> 
+    Quiz Beendet! <br>
+  </div>
+
+  <div class="card-body" id="questionBody">
     <h5 class="card-title" id="questiontext"></h5>
 
     
@@ -65,7 +71,7 @@
 
 <div class="question-footer">
 
-  <span><b>1</b> von <b id="all-questions"></b> Fragen</span>
+  <span><b id="question-number">1</b> von <b id="all-questions"></b> Fragen</span>
 
 <button onclick="nextQuestion()" id="next-button" class="btn btn-primary" disabled>Nächste Frage</button>
 

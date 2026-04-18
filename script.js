@@ -43,6 +43,24 @@ let questions = [
     answer_4: "iframe",
     right_answer: 4,
   },
+
+  {
+    question: " Was ist eine CSS?",
+    answer_1: "Cascading Style Sheets",
+    answer_2: "Computer Software System",
+    answer_3: "Central Processing Unit",
+    answer_4: "Cloud Storage Service",
+    right_answer: 1,
+  },
+
+  {
+    question: " wofür nutze ich disabled?",
+    answer_1: " um ein Element zu ändern",
+    answer_2: "um ein Element zu aktivieren",
+    answer_3: " um ein Element zu verstecken",
+    answer_4: " um ein Element zu deaktivieren",
+    right_answer: 4,
+  },
 ];
 
 let currentQuestion = 0;
@@ -53,12 +71,19 @@ function init() {
 }
 
 function showQuestion() {
-  let question = questions[currentQuestion];
-  document.getElementById("questiontext").innerHTML = question["question"];
-  document.getElementById("answer_1").innerHTML = question["answer_1"];
-  document.getElementById("answer_2").innerHTML = question["answer_2"];
-  document.getElementById("answer_3").innerHTML = question["answer_3"];
-  document.getElementById("answer_4").innerHTML = question["answer_4"];
+  if (currentQuestion >= questions.length) {
+    document.getElementById("endScreen").style = "";
+    document.getElementById("questionBody").style = "display: none;";
+  } else {
+    let question = questions[currentQuestion];
+
+    document.getElementById("question-number").innerHTML = currentQuestion + 1;
+    document.getElementById("questiontext").innerHTML = question["question"];
+    document.getElementById("answer_1").innerHTML = question["answer_1"];
+    document.getElementById("answer_2").innerHTML = question["answer_2"];
+    document.getElementById("answer_3").innerHTML = question["answer_3"];
+    document.getElementById("answer_4").innerHTML = question["answer_4"];
+  }
 }
 
 function answer(selection) {
