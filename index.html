@@ -17,28 +17,40 @@
 <body onload="init()">
 
 
-    <!-- As a link -->
 <nav class="navbar bg-body-tertiary">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
-  </div>
-</nav>
-
-<!-- As a heading -->
-<nav class="navbar bg-body-tertiary">
-  <div class="container-fluid">
-    <span class="navbar-brand mb-0 h1">Navbar</span>
+    <span class="navbar-brand mb-0 h1">QuizApp</span>
   </div>
 </nav>
 
 <div class="container">
-<div class="card quiz-card";">
-  <img src="./img/maze.jpg" class="card-img-top" alt="...">
 
+
+  
+<div class="card quiz-card";">
+  <img src="./img/maze.jpg" class="card-img-top" id="header-image" alt="...">
+
+
+  <div class="progress">
+  <div class="progress-bar" id="progress-bar" role="progressbar" style="width: 0%;" >0%</div>
+</div>
 
   <div class="card-body" id="endScreen" style="display: none;"> 
-    Quiz Beendet! <br>
+   <div class="text-center final-headline">Quiz Beendet! </div>
+   
+    
+
+
+    <div class="text-center">Du hast <b id="correct-answers">0</b> Fragen von <b id="all-win-questions">0</b> richtig beantwortet! </div>
+  
+
+    <div class="button-row">
+    <button onclick="restartGame()" class="btn btn-primary" > Erneut Spielen</button>
+    </div>
+  
   </div>
+
+
 
   <div class="card-body" id="questionBody">
     <h5 class="card-title" id="questiontext"></h5>
